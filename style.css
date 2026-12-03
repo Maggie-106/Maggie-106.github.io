@@ -85,8 +85,9 @@ h1 {
   line-height: 1.2;
   margin: 0 0 6px;
 }
-.fields span { font-weight: 600; }
-.fields .nowrap { font-weight: inherit; white-space: nowrap; }
+.fields { display: flex; gap: 0.3em; }
+.fields .label { font-weight: 600; flex-shrink: 0; }
+.fields .nowrap { white-space: nowrap; }
 
 /* Sections */
 section {
@@ -151,4 +152,6 @@ ul.plain { padding-left: 20px; margin-top: 6px; }
   .photo { width: 160px; display: block; margin: 0 auto; }
   .contact { width: fit-content; margin: 12px auto 0; }
   h1 { font-size: min(1.85rem, 8.2vw); text-align: center; }
+  .fields { flex-direction: column; gap: 0; }
+  .fields .nowrap { display: block; }
 }
