@@ -20,7 +20,7 @@ body {
 }
 
 .page {
-  max-width: 820px;
+  max-width: 880px;
   margin: 0 auto;
   padding: 40px 24px 40px;
 }
@@ -39,7 +39,7 @@ a { color: var(--accent); text-decoration: none; }
   border-bottom: 1px solid var(--rule);
 }
 .topnav-inner {
-  max-width: 820px;
+  max-width: 880px;
   margin: 0 auto;
   padding: 12px 24px;
   display: flex;
@@ -86,6 +86,7 @@ h1 {
   margin: 0 0 6px;
 }
 .fields span { font-weight: 600; }
+.fields .nowrap { font-weight: inherit; white-space: nowrap; }
 
 /* Sections */
 section {
@@ -149,4 +150,5 @@ ul.plain { padding-left: 20px; margin-top: 6px; }
   .side { width: 100%; }
   .photo { width: 160px; display: block; margin: 0 auto; }
   .contact { width: fit-content; margin: 12px auto 0; }
+  h1 { font-size: min(1.85rem, 8.2vw); text-align: center; }
 }
